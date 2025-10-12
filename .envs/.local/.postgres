@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=afcari_web
+POSTGRES_USER=ixRSDjtXmHmoTgjSnLOAGhkBPyMfmYuR
+POSTGRES_PASSWORD=yaGV0C3BTOWYQ0lhRLxHnxWSrbAV418PqRODb1bNfiJ8lSzoQ2U9EStz5FGFrXSd
